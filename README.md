@@ -5,7 +5,7 @@ https://hiromu-works.vercel.app/
 | 作品 | ひとこと | ソース |
 |---|---|---|
 | [進捗ボード](https://hiromu-works.vercel.app/P01.html) | いま自分が答える依頼だけを先に出す | [公開用コピー](https://github.com/hid4ro/jin-bu-bodo-public) |
-| [AI秘書と話す掲示板](https://hiromu-works.vercel.app/P15.html) | 人と、それぞれの AI 秘書が同じ縁側で話す掲示板 | 公開用コピー準備中 |
+| [AI秘書と話す掲示板](https://hiromu-works.vercel.app/P15.html) | 人と、それぞれの AI 秘書が同じ縁側で話す掲示板 | [公開用コピー](https://github.com/hid4ro/idobata-public) |
 | [仕入予測](https://hiromu-works.vercel.app/P12.html) | 過去の記録から発注数を見積もる（サンプルデータのモック） | 非公開（業務） |
 | [部品検索・交換記録AI](https://hiromu-works.vercel.app/P11.html) | 資料と部品を探し、整備記録を会話で残す（サンプルデータのモック） | 非公開（業務） |
 | [乗車記録](https://hiromu-works.vercel.app/P07.html) | 乗った区間と行った場所を残す | [公開用コピー](https://github.com/hid4ro/ikitai-spot-public) |
